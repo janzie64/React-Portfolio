@@ -1,1 +1,8 @@
 @import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Cal+Sans&display=swap");
+
+html {
+  background-color: #04080f;
+  font-family: "Cal Sans", "san-serif";
+  scroll-behavior: smooth;
+}

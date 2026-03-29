@@ -9,14 +9,14 @@ function Home() {
         <h3 className="text-3xl md:text-5xl font-semibold text-gray-200 mb-6">
           to our Portfolio.
         </h3>
-        <p className="text-gray-400 leading-relaxed text-lg">
+        <p className="text-gray-300 leading-relaxed text-lg">
           Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
           Laboriosam laudantium voluptas, alias atque ipsum nemo 
           blanditiis numquam quasi odio quis.
         </p>
         
         <button className="mt-8 px-8 py-3 bg-[#3E68A3] text-white rounded-lg font-medium hover:brightness-110 transition-all shadow-lg shadow-blue-900/20">
-          Contact Us
+          <a href="#contact" className="text-white">Contact Us</a>
         </button>
       </div>
 
